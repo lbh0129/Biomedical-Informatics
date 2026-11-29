@@ -1,0 +1,20 @@
+{
+  "outer_folds":5,"inner_folds":3,"split_seed":41027,
+  "seeds":[2026,2027,2028],"inner_seed":2026,
+  "input_scheme":"supervised1024","mutation_features":256,
+  "hidden":128,"embedding":32,"max_epochs":60,"patience":8,
+  "candidates":[
+    {"lr":0.001,"weight_decay":0.001,"dropout":0.20,"batch_size":32},
+    {"lr":0.0003,"weight_decay":0.01,"dropout":0.35,"batch_size":64}
+  ],
+  "methods":["concat","concat_dropout"],
+  "primary_method":"concat",
+  "modality_dropout":0.20,
+  "baseline_run":"results/deep_runs/course_gated_20261115_a",
+  "primary_contrasts":[["concat","gated"],["concat_dropout","concat"],["concat","xgb"],["concat_dropout","xgb"]],
+  "bootstrap_repeats":2000,"bootstrap_seed":15112027,
+  "scope":"Exploratory continuation after course gated OOF inspection. Historical 158 patients remain excluded. No new architecture/search selected from outer outcomes.",
+  "hypotheses":"Concatenation retains three independent 32-dimensional branch representations instead of a weighted 32-dimensional sum. A second fixed control hides one available modality for 20% of training patients to examine reliance/robustness. No enforced equal contributions.",
+  "selection":"Each method independently uses the same two inner candidates, Macro-F1 early stopping, and median best inner update count as the baseline. Same outer seeds and input policy. Primary concat model fixed regardless of resulting OOF score.",
+  "reporting":"Report all methods and four predeclared simultaneous comparisons, single seed and ensemble results, true-label anchored replay, modality masking, and inner train/eval gaps. No further search after release. Attribution uses seed2026 across all5 outer folds for both new methods."
+}

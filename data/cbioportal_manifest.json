@@ -1,0 +1,126 @@
+{
+  "repository": "https://github.com/cBioPortal/datahub",
+  "commit": "18763f8eee86d4886d7210068f745f1e509498ee",
+  "study": "brca_tcga_pan_can_atlas_2018",
+  "files": [
+    {
+      "upstream_file": "data_clinical_sample.txt",
+      "path": "data/raw/cbioportal/data_clinical_sample.txt.gz",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/data_clinical_sample.txt",
+      "uncompressed_bytes": 204137,
+      "uncompressed_sha256": "e96e6e4895a6ddcdb31d508a9e8f5676ca78ce396d2f82cd111a286a17e75ca6",
+      "local_bytes": 28184,
+      "local_sha256": "41eef45e548048e91287f0add51832ab57d7fba35345a4c0eb568a0a8f1b4a3b"
+    },
+    {
+      "upstream_file": "data_clinical_patient.txt",
+      "path": "data/raw/cbioportal/data_clinical_patient.txt.gz",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/data_clinical_patient.txt",
+      "uncompressed_bytes": 341851,
+      "uncompressed_sha256": "13c939025794ce21905ccb3409865fa08506b2283b432f8e3a3022f60a4c7682",
+      "local_bytes": 85252,
+      "local_sha256": "d63e3fbf99a83e6d9c96016dfe4595ac2b363f68d1e77316b6d6104d1027ec94"
+    },
+    {
+      "upstream_file": "data_mrna_seq_v2_rsem.txt",
+      "path": "data/raw/cbioportal/data_mrna_seq_v2_rsem.txt.gz",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/data_mrna_seq_v2_rsem.txt",
+      "uncompressed_bytes": 154654165,
+      "uncompressed_sha256": "aba030e1f04a196ee6c2118ed37e777b533f7fd24ffd1bcbde908dcee33b2eb5",
+      "local_bytes": 69953981,
+      "local_sha256": "904c77073ddea4dfc8af008f8c4cc853496a6ab57a5d1dd077deabdefcb0129e"
+    },
+    {
+      "upstream_file": "data_rppa.txt",
+      "path": "data/raw/cbioportal/data_rppa.txt.gz",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/data_rppa.txt",
+      "uncompressed_bytes": 2104426,
+      "uncompressed_sha256": "fbf1e42dd330bd2f2620098dcd0f9a918106d71acf1e9cbfd4b5181a3b12552c",
+      "local_bytes": 952011,
+      "local_sha256": "a0621aec1699eb81c783266d3e10b9c8c037e60eac0e028a54af63fa744f7157"
+    },
+    {
+      "upstream_file": "data_mutations.txt",
+      "path": "data/raw/cbioportal/data_mutations.txt.gz",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/data_mutations.txt",
+      "uncompressed_bytes": 136503542,
+      "uncompressed_sha256": "9cb009b18e3ea2efbd7ae124c7a78490135e9a9e4288b1a5ee904f5546fa7d02",
+      "local_bytes": 33566263,
+      "local_sha256": "10e7c928a1018735279f11460097be64aac5a30cd14710899e663278d63bcc3f"
+    },
+    {
+      "upstream_file": "data_gene_panel_matrix.txt",
+      "path": "data/raw/cbioportal/data_gene_panel_matrix.txt.gz",
+      "url": "https://media.githubusercontent.com/media/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/data_gene_panel_matrix.txt",
+      "uncompressed_bytes": 30349,
+      "uncompressed_sha256": "71b88aa6a5a8cb06c348db539617c32e86e69dbd2d2fe45633a95a00d83bf118",
+      "local_bytes": 4125,
+      "local_sha256": "0490ae775e688a6e8d08ec33fc066247052d97067c779e6a94098adb415b2910"
+    },
+    {
+      "upstream_file": "case_lists/cases_sequenced.txt",
+      "path": "data/raw/cbioportal/case_lists_cases_sequenced.txt",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/case_lists/cases_sequenced.txt",
+      "uncompressed_bytes": 17332,
+      "uncompressed_sha256": "ae464df8154970f13b1cfe34e5538f9286abbe8bd13e1105474638ff2b45c19a",
+      "local_bytes": 17332,
+      "local_sha256": "ae464df8154970f13b1cfe34e5538f9286abbe8bd13e1105474638ff2b45c19a"
+    },
+    {
+      "upstream_file": "meta_mrna_seq_v2_rsem.txt",
+      "path": "data/raw/cbioportal/meta_mrna_seq_v2_rsem.txt",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/meta_mrna_seq_v2_rsem.txt",
+      "uncompressed_bytes": 394,
+      "uncompressed_sha256": "67250f71b18c01f8183c364b9595249c114fb2ced0104d964ff7f2a595fd58c0",
+      "local_bytes": 394,
+      "local_sha256": "67250f71b18c01f8183c364b9595249c114fb2ced0104d964ff7f2a595fd58c0"
+    },
+    {
+      "upstream_file": "meta_rppa.txt",
+      "path": "data/raw/cbioportal/meta_rppa.txt",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/meta_rppa.txt",
+      "uncompressed_bytes": 315,
+      "uncompressed_sha256": "6f8b5abf13976fc6f1e707f5bd5833a8dd1a0d4d9d0ea75c466ab1a4f235facf",
+      "local_bytes": 315,
+      "local_sha256": "6f8b5abf13976fc6f1e707f5bd5833a8dd1a0d4d9d0ea75c466ab1a4f235facf"
+    },
+    {
+      "upstream_file": "meta_mutations.txt",
+      "path": "data/raw/cbioportal/meta_mutations.txt",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/meta_mutations.txt",
+      "uncompressed_bytes": 332,
+      "uncompressed_sha256": "597c870f6510c741af170a2066a9e90a94bdb79424b7eab52d982a167ef19602",
+      "local_bytes": 332,
+      "local_sha256": "597c870f6510c741af170a2066a9e90a94bdb79424b7eab52d982a167ef19602"
+    },
+    {
+      "upstream_file": "meta_study.txt",
+      "path": "data/raw/cbioportal/meta_study.txt",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/meta_study.txt",
+      "uncompressed_bytes": 634,
+      "uncompressed_sha256": "c216ae618e84ef26a684ff01839166aa4f3a37aef23d032444cfe56b3e3048d8",
+      "local_bytes": 634,
+      "local_sha256": "c216ae618e84ef26a684ff01839166aa4f3a37aef23d032444cfe56b3e3048d8"
+    },
+    {
+      "upstream_file": "LICENSE",
+      "path": "data/raw/cbioportal/LICENSE",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/LICENSE",
+      "uncompressed_bytes": 446,
+      "uncompressed_sha256": "a290da9a9b7f53084667f3b21cc3b4fce4168f917994e7516a02dd0e44385d38",
+      "local_bytes": 446,
+      "local_sha256": "a290da9a9b7f53084667f3b21cc3b4fce4168f917994e7516a02dd0e44385d38"
+    },
+    {
+      "upstream_file": "README.md",
+      "path": "data/raw/cbioportal/README.md",
+      "url": "https://raw.githubusercontent.com/cBioPortal/datahub/18763f8eee86d4886d7210068f745f1e509498ee/public/brca_tcga_pan_can_atlas_2018/README.md",
+      "uncompressed_bytes": 1541,
+      "uncompressed_sha256": "7969716b3516ab0d994efa9dee8d19cba42efe1e48ab476a3aba9062d54b56e6",
+      "local_bytes": 1541,
+      "local_sha256": "7969716b3516ab0d994efa9dee8d19cba42efe1e48ab476a3aba9062d54b56e6"
+    }
+  ],
+  "total_uncompressed_bytes": 293859464,
+  "total_local_bytes": 104610810
+}

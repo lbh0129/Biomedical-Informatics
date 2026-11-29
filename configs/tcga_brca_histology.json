@@ -1,0 +1,14 @@
+{
+  "seed": 2026,
+  "task": "TCGA-BRCA histology: IDC=0, ILC=1",
+  "views": ["mRNA", "RPPA", "mutation"],
+  "patient_split": [0.6, 0.2, 0.2],
+  "primary_metric": "macro_f1",
+  "lr_grid": {"k_per_view": [50, 150], "C": [0.01, 0.1, 1.0]},
+  "xgb_grid": {"k_per_view": [50, 150], "max_depth": [2, 3, 4], "n_estimators": 160, "learning_rate": 0.05},
+  "max_feature_missing_train": 0.2,
+  "min_mutation_train_count": 3,
+  "bootstrap_repeats": 1000,
+  "cv_folds": 3,
+  "protocol": "Patient-matched complete-modality primary IDC/ILC tumors; one sample per patient; stratified 60/20/20; training-only preprocessing; validation Macro-F1 chooses each model and the champion; no validation refit; freeze before test. Early, late and CDH1 ablations are prespecified."
+}

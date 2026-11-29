@@ -1,0 +1,20 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.gmt text eol=lf
+*.gmt whitespace=-blank-at-eol
+*.ps1 text eol=crlf
+*.png binary
+# The v3 HGNC reference is authenticated by its exact downloaded-subset bytes.
+data/reference/hgnc_v3_audit_subset.csv -text whitespace=cr-at-eol
+# v3.1 official reference snapshots are authenticated byte-for-byte.
+data/reference/reactome_v97_v31/* -text whitespace=cr-at-eol
+configs/deep_v31_validation.json -text whitespace=cr-at-eol
+scripts/reproduce_deep_v31.ps1 -text whitespace=cr-at-eol
+results/deep_runs/validation_v31_20261014_a/** -text whitespace=cr-at-eol
+# Preserve an official pathway title's trailing space as source data.
+results/deep_runs/validation_v31_20261014_a/official_interpretation/occurrence_conditioned_ranking.csv whitespace=cr-at-eol,-blank-at-eol
+# Final execution records authenticate exact JUnit/log/report evidence bytes.
+results/final_acceptance/** -text whitespace=cr-at-eol

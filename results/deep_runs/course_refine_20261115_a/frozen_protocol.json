@@ -1,0 +1,83 @@
+{
+  "config": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "split_seed": 41027,
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "inner_seed": 2026,
+    "input_scheme": "supervised1024",
+    "mutation_features": 256,
+    "hidden": 128,
+    "embedding": 32,
+    "max_epochs": 60,
+    "patience": 8,
+    "candidates": [
+      {
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "dropout": 0.2,
+        "batch_size": 32
+      },
+      {
+        "lr": 0.0003,
+        "weight_decay": 0.01,
+        "dropout": 0.35,
+        "batch_size": 64
+      }
+    ],
+    "methods": [
+      "concat",
+      "concat_dropout"
+    ],
+    "primary_method": "concat",
+    "modality_dropout": 0.2,
+    "baseline_run": "results/deep_runs/course_gated_20261115_a",
+    "primary_contrasts": [
+      [
+        "concat",
+        "gated"
+      ],
+      [
+        "concat_dropout",
+        "concat"
+      ],
+      [
+        "concat",
+        "xgb"
+      ],
+      [
+        "concat_dropout",
+        "xgb"
+      ]
+    ],
+    "bootstrap_repeats": 2000,
+    "bootstrap_seed": 15112027,
+    "scope": "Exploratory continuation after course gated OOF inspection. Historical 158 patients remain excluded. No new architecture/search selected from outer outcomes.",
+    "hypotheses": "Concatenation retains three independent 32-dimensional branch representations instead of a weighted 32-dimensional sum. A second fixed control hides one available modality for 20% of training patients to examine reliance/robustness. No enforced equal contributions.",
+    "selection": "Each method independently uses the same two inner candidates, Macro-F1 early stopping, and median best inner update count as the baseline. Same outer seeds and input policy. Primary concat model fixed regardless of resulting OOF score.",
+    "reporting": "Report all methods and four predeclared simultaneous comparisons, single seed and ensemble results, true-label anchored replay, modality masking, and inner train/eval gaps. No further search after release. Attribution uses seed2026 across all5 outer folds for both new methods."
+  },
+  "source_hashes": {
+    "D:\\AI\\Biomedical-MultiOmics\\src\\brca_fusion_course\\refinement.py": "9e91019fd2df718fb1f694d8d5d5b1034e91ec4105ee2ceed10087e5b74ea5cd",
+    "D:\\AI\\Biomedical-MultiOmics\\configs\\course_refinement.json": "469887cdf7a08cfa0b475e7ebce69b8f82796d231305ba8ab52b6803b5b749f7",
+    "D:\\AI\\Biomedical-MultiOmics\\src\\brca_fusion_course\\experiment.py": "f03efd19a29f06bb4b9b0b87197a036c4523cdee4238f4fa44987f2e1d374c2f",
+    "D:\\AI\\Biomedical-MultiOmics\\src\\brca_fusion_deep\\data.py": "d72cb28d2d8b62947bf18b33aeffdc71d52f4cfa6dcd4223c077dde7d3c5e62e",
+    "D:\\AI\\Biomedical-MultiOmics\\src\\brca_fusion_deep_v3\\data.py": "957c3b59ab9797195a99decde58d0a4ba59d23747e8d9d2f0aeb7239df4d1d88",
+    "D:\\AI\\Biomedical-MultiOmics\\src\\brca_fusion\\data.py": "c0d046ffdd73d27d607c5b281f10f6069fb0e147cdcbeb153198a04a4a8fb3cf",
+    "D:\\AI\\Biomedical-MultiOmics\\data\\processed\\tcga_brca_v1\\prepared_checksums.json": "a99d42e9bcec5e2727ea478abffe97a062f5a35516516cc12c453076bd253cfa",
+    "D:\\AI\\Biomedical-MultiOmics\\requirements-deep-lock.txt": "f72bd8adddab0edba07a7c30db5bec0326970cc562bc517cbaca4110979e4ba8",
+    "D:\\AI\\Biomedical-MultiOmics\\results\\deep_runs\\course_gated_20261115_a\\frozen_protocol.json": "4bef490fea8b844ae36a24df990e70316007a64a06f63010137c500a7c1e56c7",
+    "D:\\AI\\Biomedical-MultiOmics\\results\\deep_runs\\course_gated_20261115_a\\acceptance\\checkpoint_checksums.json": "0c2b57b67fc81e6ffae7d0a2ad12b5a1b266d9d3d984495d2db9cab670c1e1fc",
+    "D:\\AI\\Biomedical-MultiOmics\\results\\deep_runs\\course_gated_20261115_a\\private\\seed_oof.csv": "3c132581a7bcdfa150bd044e00bb8e9faad14b2ae76726cfbae65009e76653e5"
+  },
+  "classes": [
+    "IDC",
+    "ILC"
+  ],
+  "n": 628,
+  "previous_results_seen": true
+}

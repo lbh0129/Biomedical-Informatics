@@ -1,0 +1,8 @@
+{
+  "library": "Reactome_2022",
+  "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=Reactome_2022",
+  "sha256": "cfe1adc75aa3137ba74c1b35a3098e88ea1708b204e5edfd788092b7ef5c08f8",
+  "bytes": 778913,
+  "pathways": 1818,
+  "license": "Reactome data CC0; via Enrichr; frozen 2022 library"
+}

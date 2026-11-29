@@ -1,0 +1,6 @@
+{
+  "python": "3.11.9",
+  "torch": "2.10.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "cuda": "13.0"
+}

@@ -1,0 +1,17 @@
+{
+  "outer_folds": 5, "inner_folds": 3, "split_seed": 41027,
+  "seeds": [2026, 2027, 2028], "inner_seed": 2026,
+  "input_scheme": "supervised1024", "mutation_features": 256,
+  "hidden": 128, "embedding": 32, "max_epochs": 60, "patience": 8,
+  "candidates": [
+    {"lr": 0.001, "weight_decay": 0.001, "dropout": 0.20, "batch_size": 32},
+    {"lr": 0.0003, "weight_decay": 0.01, "dropout": 0.35, "batch_size": 64}
+  ],
+  "methods": ["gated", "equal", "rna", "rna_rppa", "lr", "xgb", "late_lr"],
+  "bootstrap_repeats": 2000, "bootstrap_seed": 15112026,
+  "primary_contrasts": [["gated", "equal"], ["gated", "rna"], ["gated", "xgb"]],
+  "scope": "Exploratory continuation after earlier OOF inspection; 628 development patients only; historical 158 remain excluded.",
+  "selection": "Each method independently selects one of two candidates by mean inner Macro-F1; strict ties retain first. Neural early stopping on inner Macro-F1, patience 8. Outer refit uses median inner best update count, no outer early stopping. Three outer seeds, mean probability ensemble. No threshold tuning.",
+  "preprocessing": "Frozen v3 Preprocessor: train-only supervised ANOVA top1024 RNA; train-only prevalence top256 mutations; eligible RPPA assays; observation mask; continuous standardization only. No forced marker inclusion.",
+  "interpretation": "Gated models: held-out modality removal with masks; feature gradient-times-input for continuous modalities; 0-to-1 discrete mutation probability changes. Gate values describe model behavior, not causal importance. No pathway claim."
+}

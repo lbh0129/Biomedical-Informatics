@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "new_models_replayed": 30,
+  "previous_models_replayed": 75,
+  "max_abs_error": 1.1102230246251565e-16,
+  "true_labels_checked": true,
+  "input_identity_checked": true,
+  "frozen_sources_checked": true,
+  "historical_holdout_evaluated": false,
+  "report_source_sha256": "bcca5a04a58936290bdbdf09035990bdd7052a9f3ba877ee0be188bac7c5fc6d",
+  "current_oof_sha256": "cb081134ccae6868dc36e48a898e81daf1932083eabc293a138ac2292de2bc3b",
+  "previous_oof_sha256": "3c132581a7bcdfa150bd044e00bb8e9faad14b2ae76726cfbae65009e76653e5"
+}
