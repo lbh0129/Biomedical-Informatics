@@ -4,8 +4,6 @@
 
 ## 汇报与结果文件导航
 
-- **课程汇报 PPT：** [吉林大学_三组学融合_改进汇报_润色版.pptx](deliverables/吉林大学_三组学融合_改进汇报_润色版.pptx)
-- **课程汇报 PDF（在线预览）：** [吉林大学_三组学融合_改进汇报_润色版.pdf](deliverables/吉林大学_三组学融合_改进汇报_润色版.pdf)
 - **完整实验报告（含统计检验、模态遮蔽与归因）：** [实验报告.md](results/deep_runs/course_refine_20261115_a/report_release/实验报告.md)
 - **全部模型同协议对比表：** [comparison.csv](results/deep_runs/course_refine_20261115_a/report_release/comparison.csv)
 - **实验图表：** [benchmark.png](results/deep_runs/course_refine_20261115_a/report_release/figures/benchmark.png) · [confusion.png](results/deep_runs/course_refine_20261115_a/report_release/figures/confusion.png) · [modality_masking.png](results/deep_runs/course_refine_20261115_a/report_release/figures/modality_masking.png) · [stability_and_gap.png](results/deep_runs/course_refine_20261115_a/report_release/figures/stability_and_gap.png)
@@ -45,4 +43,29 @@
 | 早期融合 XGBoost（同输入） | 0.8844 | 0.8755 | 0.9315 | 0.8364 | 0.7863 | 0.9578 |
 
 - **抗缺失鲁棒性与生物学解释：**
-  - **打破单模态塌缩**：固定模型隐藏最强模态 mRNA 时，原门控网络 Macro-F1 骤降至 
+  - **打破单模态塌缩**：固定模型隐藏最强模态 mRNA 时，原门控网络 Macro-F1 骤降至 0.4425，而三分支拼接网络仍维持在 0.7971（高出 +0.3546）；隐藏 RPPA 后拼接网络降至 0.8094，证实蛋白组真正参与联合决策。
+  - **跨组学标志物互证**：主模型在全部 5 个外层折均稳定将 CDH1（mRNA/突变）、CDH1 / E-Cadherin（RPPA）及 CTNNB1 / beta-Catenin（RPPA）排在各组学前列，与浸润性小叶癌（ILC）经典的细胞黏附复合体失活机制一致。
+  - **客观边界**：在 N=628 的高维小样本表格任务上，同输入 XGBoost（0.8844）仍显著强于深度网络，且当前结果属于单队列探索性研究，未宣称替代临床诊断。
+
+## 从零完整复现指南
+
+系统要求：Windows 10/11 + Python 3.11 + 支持 CUDA 的 NVIDIA GPU（PublicTests 仅需 CPU）。在仓库根目录打开 PowerShell：
+
+```powershell
+# 1. 自动创建 .venv-deep 并安装锁定依赖
+.\scripts\reproduce_course_full.ps1 -Mode EnvOnly
+
+# 2. 运行单元与 GPU 拟合/回放测试（纯 CPU 环境可改为 -Mode PublicTests）
+.\scripts\reproduce_course_full.ps1 -Mode AllTests
+
+# 3. 仅下载并校验匹配公开 TCGA-BRCA 三组学数据（约 104.6 MB，仅保存在本地忽略目录）
+.\scripts\reproduce_course_full.ps1 -Mode PrepareData
+
+# 4. 一键从零完整复现（准备数据 -> 训练参照与拼接模型 -> 回放生成报告 -> 运行全套测试）
+.\scripts\reproduce_course_full.ps1 -Mode FullReproduce -RunPrefix course_repro_new
+```
+
+## 数据隐私与许可说明
+
+- 本仓库仅包含源码、实验配置、公开参考通路库（Reactome 2022）及聚合统计结果，**不包含** TCGA 原始/处理后患者级矩阵、模型检查点（checkpoints/）及逐患者预测明细（private/）。
+- 代码采用 [MIT License](LICENSE)；上游 TCGA 数据遵守 docs/UPSTREAM_DATA_LICENSE.txt 及 GDC 数据访问政策。
